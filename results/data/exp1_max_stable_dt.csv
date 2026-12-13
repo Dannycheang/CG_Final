@@ -1,0 +1,29 @@
+integrator,integrator_label,stiffness_N_per_m,max_stable_dt_s,max_stable_dt_ms,reached_ceiling,energy_drift_at_max_dt_J
+explicit_euler,Explicit Euler,100.0,9.0625e-05,0.090625,False,1.2717266967069087
+explicit_euler,Explicit Euler,250.0,4.937500000000001e-05,0.04937500000000001,False,1.4669880310971655
+explicit_euler,Explicit Euler,500.0,0.0,0.0,False,0.0
+explicit_euler,Explicit Euler,1000.0,0.0,0.0,False,0.0
+explicit_euler,Explicit Euler,2500.0,0.0,0.0,False,0.0
+explicit_euler,Explicit Euler,5000.0,0.0,0.0,False,0.0
+explicit_euler,Explicit Euler,10000.0,0.0,0.0,False,0.0
+semi_implicit_euler,Semi-Implicit Euler,100.0,0.0025250000000000003,2.5250000000000004,False,-0.027670018766426274
+semi_implicit_euler,Semi-Implicit Euler,250.0,0.0016,1.6,False,-0.033934516220674116
+semi_implicit_euler,Semi-Implicit Euler,500.0,0.0011250000000000001,1.1250000000000002,False,-0.061080486431867254
+semi_implicit_euler,Semi-Implicit Euler,1000.0,0.0008,0.8,False,-0.12883673845827248
+semi_implicit_euler,Semi-Implicit Euler,2500.0,0.00050625,0.50625,False,-0.3630850383869735
+semi_implicit_euler,Semi-Implicit Euler,5000.0,0.00035625,0.35625,False,-0.7887140953466725
+semi_implicit_euler,Semi-Implicit Euler,10000.0,0.000253125,0.253125,False,-1.6897391908858532
+verlet,Verlet,100.0,0.0025250000000000003,2.5250000000000004,False,-0.027759908321002502
+verlet,Verlet,250.0,0.0016,1.6,False,-0.03406024633785787
+verlet,Verlet,500.0,0.0011250000000000001,1.1250000000000002,False,-0.06125172658523992
+verlet,Verlet,1000.0,0.0008,0.8,False,-0.1298979658563444
+verlet,Verlet,2500.0,0.00050625,0.50625,False,-0.3633953336439344
+verlet,Verlet,5000.0,0.00035625,0.35625,False,-0.7900756462521419
+verlet,Verlet,10000.0,0.000253125,0.253125,False,-1.6824558998702366
+implicit_euler,Implicit Euler (CG),100.0,0.025,25.0,True,-0.07702122723708449
+implicit_euler,Implicit Euler (CG),250.0,0.025,25.0,True,-0.06598675990959268
+implicit_euler,Implicit Euler (CG),500.0,0.025,25.0,True,-0.09923646529517871
+implicit_euler,Implicit Euler (CG),1000.0,0.025,25.0,True,-0.18707369772572724
+implicit_euler,Implicit Euler (CG),2500.0,0.025,25.0,True,-0.46829474023259543
+implicit_euler,Implicit Euler (CG),5000.0,0.025,25.0,True,-0.9418788793598969
+implicit_euler,Implicit Euler (CG),10000.0,0.025,25.0,True,-1.896233002746802

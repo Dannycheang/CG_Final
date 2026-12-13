@@ -1,0 +1,13 @@
+{
+  "exp1": {
+    "num_max_dt_records": 28,
+    "num_energy_samples": 606
+  },
+  "exp2": {
+    "num_drape_configs": 18
+  },
+  "exp3": {
+    "num_perf_records": 32
+  },
+  "total_runtime_seconds": 308.34
+}

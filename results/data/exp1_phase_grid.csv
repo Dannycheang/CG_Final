@@ -1,0 +1,141 @@
+integrator,integrator_label,stiffness_N_per_m,dt_ms,stable,energy_drift_J
+explicit_euler,Explicit Euler,100.0,0.3,0,2.012670509621057
+explicit_euler,Explicit Euler,100.0,0.6,0,2.905578265388518
+explicit_euler,Explicit Euler,100.0,1.2,0,4.667125955088567
+explicit_euler,Explicit Euler,100.0,2.5,0,2.1373225685819057
+explicit_euler,Explicit Euler,100.0,5.0,0,1.7970985550000234
+explicit_euler,Explicit Euler,100.0,10.0,0,10.25149641709822
+explicit_euler,Explicit Euler,100.0,20.0,0,6.10328731245289
+explicit_euler,Explicit Euler,500.0,0.3,0,6.011515616690202
+explicit_euler,Explicit Euler,500.0,0.6,0,7.2220893158897095
+explicit_euler,Explicit Euler,500.0,1.2,0,24.175770367464043
+explicit_euler,Explicit Euler,500.0,2.5,0,19.586475526936542
+explicit_euler,Explicit Euler,500.0,5.0,0,3.4680988256945127
+explicit_euler,Explicit Euler,500.0,10.0,0,45.44904287212221
+explicit_euler,Explicit Euler,500.0,20.0,0,3.398795809319998
+explicit_euler,Explicit Euler,2000.0,0.3,0,851.0767001679518
+explicit_euler,Explicit Euler,2000.0,0.6,0,347.8731691340143
+explicit_euler,Explicit Euler,2000.0,1.2,0,58.72631861916263
+explicit_euler,Explicit Euler,2000.0,2.5,0,13.8694226821396
+explicit_euler,Explicit Euler,2000.0,5.0,0,3.3948286773628213
+explicit_euler,Explicit Euler,2000.0,10.0,0,13.579314709451289
+explicit_euler,Explicit Euler,2000.0,20.0,0,54.31725883780514
+explicit_euler,Explicit Euler,5000.0,0.3,0,990.4172951089872
+explicit_euler,Explicit Euler,5000.0,0.6,0,924759.6649018996
+explicit_euler,Explicit Euler,5000.0,1.2,0,4412.407906579187
+explicit_euler,Explicit Euler,5000.0,2.5,0,192.4399719256294
+explicit_euler,Explicit Euler,5000.0,5.0,0,21.21918377563741
+explicit_euler,Explicit Euler,5000.0,10.0,0,84.87673510254965
+explicit_euler,Explicit Euler,5000.0,20.0,0,339.5069404101986
+explicit_euler,Explicit Euler,10000.0,0.3,0,494329.7373009594
+explicit_euler,Explicit Euler,10000.0,0.6,0,999.0
+explicit_euler,Explicit Euler,10000.0,1.2,0,123002.64442086514
+explicit_euler,Explicit Euler,10000.0,2.5,0,981.1563146657103
+explicit_euler,Explicit Euler,10000.0,5.0,0,84.88065625709936
+explicit_euler,Explicit Euler,10000.0,10.0,0,339.52262502839744
+explicit_euler,Explicit Euler,10000.0,20.0,0,1358.0905001135898
+semi_implicit_euler,Semi-Implicit Euler,100.0,0.3,1,-0.017620755592096415
+semi_implicit_euler,Semi-Implicit Euler,100.0,0.6,1,-0.01756849555688511
+semi_implicit_euler,Semi-Implicit Euler,100.0,1.2,1,-0.017451821590841465
+semi_implicit_euler,Semi-Implicit Euler,100.0,2.5,1,-0.017166506694030748
+semi_implicit_euler,Semi-Implicit Euler,100.0,5.0,0,22.319638169710345
+semi_implicit_euler,Semi-Implicit Euler,100.0,10.0,0,273.78488565472736
+semi_implicit_euler,Semi-Implicit Euler,100.0,20.0,0,5.7605395888530975
+semi_implicit_euler,Semi-Implicit Euler,500.0,0.3,1,-0.04733389597671289
+semi_implicit_euler,Semi-Implicit Euler,500.0,0.6,1,-0.047234466593176094
+semi_implicit_euler,Semi-Implicit Euler,500.0,1.2,0,6.826807599504564
+semi_implicit_euler,Semi-Implicit Euler,500.0,2.5,0,8.473097059203392
+semi_implicit_euler,Semi-Implicit Euler,500.0,5.0,0,2.905794662857945
+semi_implicit_euler,Semi-Implicit Euler,500.0,10.0,0,43.473574331207374
+semi_implicit_euler,Semi-Implicit Euler,500.0,20.0,0,246.4449714713514
+semi_implicit_euler,Semi-Implicit Euler,2000.0,0.3,1,-0.23228808268002377
+semi_implicit_euler,Semi-Implicit Euler,2000.0,0.6,0,4768.673580334004
+semi_implicit_euler,Semi-Implicit Euler,2000.0,1.2,0,81214.16506531599
+semi_implicit_euler,Semi-Implicit Euler,2000.0,2.5,0,13214.34280355354
+semi_implicit_euler,Semi-Implicit Euler,2000.0,5.0,0,173.7657682095933
+semi_implicit_euler,Semi-Implicit Euler,2000.0,10.0,0,982.0040297648645
+semi_implicit_euler,Semi-Implicit Euler,2000.0,20.0,0,45330.63352668531
+semi_implicit_euler,Semi-Implicit Euler,5000.0,0.3,1,-0.6794553916347961
+semi_implicit_euler,Semi-Implicit Euler,5000.0,0.6,0,999.0
+semi_implicit_euler,Semi-Implicit Euler,5000.0,1.2,0,999.0
+semi_implicit_euler,Semi-Implicit Euler,5000.0,2.5,0,1205146.204551032
+semi_implicit_euler,Semi-Implicit Euler,5000.0,5.0,0,619.4258218886436
+semi_implicit_euler,Semi-Implicit Euler,5000.0,10.0,0,34539.94618154913
+semi_implicit_euler,Semi-Implicit Euler,5000.0,20.0,0,909104.2291098142
+semi_implicit_euler,Semi-Implicit Euler,10000.0,0.3,0,4635503.593213091
+semi_implicit_euler,Semi-Implicit Euler,10000.0,0.6,0,999.0
+semi_implicit_euler,Semi-Implicit Euler,10000.0,1.2,0,999.0
+semi_implicit_euler,Semi-Implicit Euler,10000.0,2.5,0,42596587.54353035
+semi_implicit_euler,Semi-Implicit Euler,10000.0,5.0,0,9452.24779529523
+semi_implicit_euler,Semi-Implicit Euler,10000.0,10.0,0,384900.0970707074
+semi_implicit_euler,Semi-Implicit Euler,10000.0,20.0,0,7893056.4078176515
+verlet,Verlet,100.0,0.3,1,-0.017615439307812952
+verlet,Verlet,100.0,0.6,1,-0.01756182391711647
+verlet,Verlet,100.0,1.2,1,-0.017453881818398465
+verlet,Verlet,100.0,2.5,1,-0.017228040518439514
+verlet,Verlet,100.0,5.0,0,7.030052767735272
+verlet,Verlet,100.0,10.0,0,65.66836985085578
+verlet,Verlet,100.0,20.0,0,18605.514434508455
+verlet,Verlet,500.0,0.3,1,-0.04735251040349153
+verlet,Verlet,500.0,0.6,1,-0.047320047361136375
+verlet,Verlet,500.0,1.2,0,40.857859603228114
+verlet,Verlet,500.0,2.5,0,1.6447509540251661
+verlet,Verlet,500.0,5.0,0,851.5818626581389
+verlet,Verlet,500.0,10.0,0,11.418553891226413
+verlet,Verlet,500.0,20.0,0,46.71034000463607
+verlet,Verlet,2000.0,0.3,1,-0.23422135838590963
+verlet,Verlet,2000.0,0.6,0,1771.7562484890232
+verlet,Verlet,2000.0,1.2,0,12451.223641052658
+verlet,Verlet,2000.0,2.5,0,3406.0959295979915
+verlet,Verlet,2000.0,5.0,0,45.65602177927524
+verlet,Verlet,2000.0,10.0,0,186.08701479878252
+verlet,Verlet,2000.0,20.0,0,7552.621156787743
+verlet,Verlet,5000.0,0.3,1,-0.6752091119380679
+verlet,Verlet,5000.0,0.6,0,999.0
+verlet,Verlet,5000.0,1.2,0,999.0
+verlet,Verlet,5000.0,2.5,0,347847.6230789725
+verlet,Verlet,5000.0,5.0,0,461.294480945987
+verlet,Verlet,5000.0,10.0,0,4705.9195579331
+verlet,Verlet,5000.0,20.0,0,192383.41857500022
+verlet,Verlet,10000.0,0.3,0,529464.844674722
+verlet,Verlet,10000.0,0.6,0,999.0
+verlet,Verlet,10000.0,1.2,0,999.0
+verlet,Verlet,10000.0,2.5,0,10074492.85510355
+verlet,Verlet,10000.0,5.0,0,1217.2040058868042
+verlet,Verlet,10000.0,10.0,0,68986.20456991233
+verlet,Verlet,10000.0,20.0,0,1817720.763935871
+implicit_euler,Implicit Euler (CG),100.0,0.3,1,-0.025467328158535363
+implicit_euler,Implicit Euler (CG),100.0,0.6,1,-0.029475644244588484
+implicit_euler,Implicit Euler (CG),100.0,1.2,1,-0.033980651617953495
+implicit_euler,Implicit Euler (CG),100.0,2.5,1,-0.03998068641667807
+implicit_euler,Implicit Euler (CG),100.0,5.0,1,-0.04819729452554089
+implicit_euler,Implicit Euler (CG),100.0,10.0,1,-0.058163458636245835
+implicit_euler,Implicit Euler (CG),100.0,20.0,1,-0.06603903178510517
+implicit_euler,Implicit Euler (CG),500.0,0.3,1,-0.08729944158218039
+implicit_euler,Implicit Euler (CG),500.0,0.6,1,-0.08845519450202444
+implicit_euler,Implicit Euler (CG),500.0,1.2,1,-0.08872048883420058
+implicit_euler,Implicit Euler (CG),500.0,2.5,1,-0.08912372541962732
+implicit_euler,Implicit Euler (CG),500.0,5.0,1,-0.08976435409525063
+implicit_euler,Implicit Euler (CG),500.0,10.0,1,-0.09079913027997488
+implicit_euler,Implicit Euler (CG),500.0,20.0,1,-0.09222031414341814
+implicit_euler,Implicit Euler (CG),2000.0,0.3,1,-0.3579715864160615
+implicit_euler,Implicit Euler (CG),2000.0,0.6,1,-0.3606203235106227
+implicit_euler,Implicit Euler (CG),2000.0,1.2,1,-0.36258559880299934
+implicit_euler,Implicit Euler (CG),2000.0,2.5,1,-0.3640838498505672
+implicit_euler,Implicit Euler (CG),2000.0,5.0,1,-0.36479303876568014
+implicit_euler,Implicit Euler (CG),2000.0,10.0,1,-0.36582363166917675
+implicit_euler,Implicit Euler (CG),2000.0,20.0,1,-0.367270305187287
+implicit_euler,Implicit Euler (CG),5000.0,0.3,1,-0.9299603103164285
+implicit_euler,Implicit Euler (CG),5000.0,0.6,1,-0.9313259087142733
+implicit_euler,Implicit Euler (CG),5000.0,1.2,1,-0.9323642222663082
+implicit_euler,Implicit Euler (CG),5000.0,2.5,1,-0.9331495963703031
+implicit_euler,Implicit Euler (CG),5000.0,5.0,1,-0.9337870086020668
+implicit_euler,Implicit Euler (CG),5000.0,10.0,1,-0.9348929771708296
+implicit_euler,Implicit Euler (CG),5000.0,20.0,1,-0.9365597339788194
+implicit_euler,Implicit Euler (CG),10000.0,0.3,1,-1.8810438531418407
+implicit_euler,Implicit Euler (CG),10000.0,0.6,1,-1.88274328340623
+implicit_euler,Implicit Euler (CG),10000.0,1.2,1,-1.8838138439247207
+implicit_euler,Implicit Euler (CG),10000.0,2.5,1,-1.8843180341684653
+implicit_euler,Implicit Euler (CG),10000.0,5.0,1,-1.8848813141992955
+implicit_euler,Implicit Euler (CG),10000.0,10.0,1,-1.885658938700172
+implicit_euler,Implicit Euler (CG),10000.0,20.0,1,-1.8875552764556396
